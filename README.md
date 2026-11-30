@@ -10,9 +10,9 @@ damage and whether their moves hit. After enough matches the log is a dataset
 for asking when 9s come up. Only 1v1 matches with G&W are logged; without G&W
 the plugin does nothing. Read-only: safe to leave on online.
 
-![Judge](docs/media/judge.gif)
+<video src="https://git.syntaxbyexample.com/intpa/ssbu-gnw-judge-log/media/blob/7a6eaf487e4cbc50d884d9ea082cecaaea7f4d82" aria-label="Judge" autoplay muted loop playsinline controls></video>
 
-*A 6 out of a dash that hits a CPU Ridley, logged below (Eden, 2026-10-29).*
+*A 6 out of a dash that hits a CPU Ridley, logged below (Eden, 2026-10-29).* [Open the clip](docs/media/judge.mp4)
 
 ## How it works
 
