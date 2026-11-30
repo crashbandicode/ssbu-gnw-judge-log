@@ -12,7 +12,7 @@ the plugin does nothing. Read-only: safe to leave on online.
 
 <video src="https://git.syntaxbyexample.com/intpa/ssbu-gnw-judge-log/media/blob/7a6eaf487e4cbc50d884d9ea082cecaaea7f4d82" aria-label="Judge" autoplay muted loop playsinline controls></video>
 
-*A 6 out of a dash that hits a CPU Ridley, logged below (Eden, 2026-10-29).* [Open the clip](docs/media/judge.mp4)
+*Judge 6 out of a dash hits CPU Ridley (Eden, 2026-10-29).* [Open the clip](docs/media/judge.mp4)
 
 ## How it works
 
